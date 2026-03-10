@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BatStore - Cart</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <h2>🏏 BatStore</h2>
+
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li>
+          <a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+        </li>
+      </ul>
+    </nav>
+
+    <h2>Your Cart</h2>
+
+    <div id="cart-container"></div>
+
+    <h3 style="text-align: center; margin-top: 20px">
+      Total: ₹<span id="total">0</span>
+    </h3>
+
+    <div style="text-align: center; margin-top: 15px">
+      <button class="checkout">Place Order</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BatStore - Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <nav>
+    <h2>🏏 BatStore</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li>
+        <a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+      </li>
+    </ul>
+  </nav>
+
+  <h2>All Cricket Bats</h2>
+
+  <div class="products">
+    <div class="product">
+      <img src="bat/mrf.jpg" />
+      <h3>MRF Genius Grand</h3>
+      <p>₹18999</p>
+      <button onclick="addToCart('MRF Genius Grand', 18999, 'bat/mrf.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/hitman.jpg" />
+      <h3>CEAT Hitman Edition</h3>
+      <p>₹16999</p>
+      <button onclick="addToCart('CEAT Hitman Edition', 16999, 'bat/hitman.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/sg.jpg" />
+      <h3>SG Sunny Tonny</h3>
+      <p>₹15999</p>
+      <button onclick="addToCart('SG Sunny Tonny', 15999, 'bat/sg.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/kookabura.jpg" />
+      <h3>Kookaburra Kahuna</h3>
+      <p>₹17999</p>
+      <button onclick="addToCart('Kookaburra Kahuna', 17999, 'bat/kookabura.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/ss.jpg" />
+      <h3>SS Ton Gladiator</h3>
+      <p>₹16499</p>
+      <button onclick="addToCart('SS Ton Gladiator', 16499, 'bat/ss.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/mrf vk.jpg" />
+      <h3>MRF VK18 Edition</h3>
+      <p>₹17500</p>
+      <button onclick="addToCart('MRF VK18 Edition', 17500, 'bat/mrf vk.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/ceat.jpg" />
+      <h3>CEAT Rohit Sharma</h3>
+      <p>₹16800</p>
+      <button onclick="addToCart('CEAT Rohit Sharma', 16800, 'bat/ceat.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/sg klr.jpg" />
+      <h3>SG KLR Edition</h3>
+      <p>₹15800</p>
+      <button onclick="addToCart('SG KLR Edition', 15800, 'bat/sg klr.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/kookabura ghost.jpg" />
+      <h3>Kookaburra Ghost</h3>
+      <p>₹17200</p>
+      <button onclick="addToCart('Kookaburra Ghost', 17200, 'bat/kookabura ghost.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/ss master.jpg" />
+      <h3>SS Master 1000</h3>
+      <p>₹14900</p>
+      <button onclick="addToCart('SS Master 1000', 14900, 'bat/ss master.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/mrf chase.jpg" />
+      <h3>MRF Chase Master</h3>
+      <p>₹17800</p>
+      <button onclick="addToCart('MRF Chase Master', 17800, 'bat/mrf chase.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/ceat drive.jpg" />
+      <h3>CEAT Power Drive</h3>
+      <p>₹16200</p>
+      <button onclick="addToCart('CEAT Power Drive', 16200, 'bat/ceat drive.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/sg pant.jpg" />
+      <h3>SG Rishabh Edition</h3>
+      <p>₹15700</p>
+      <button onclick="addToCart('SG Rishabh Edition', 15700, 'bat/sg pant.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/kookabura beast.jpg" />
+      <h3>Kookaburra Beast</h3>
+      <p>₹18100</p>
+      <button onclick="addToCart('Kookaburra Beast', 18100, 'bat/kookabura beast.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/ss vintage.jpg" />
+      <h3>SS Vintage Pro</h3>
+      <p>₹17000</p>
+      <button onclick="addToCart('SS Vintage Pro', 17000, 'bat/ss vintage.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/mrf drive king.jpg" />
+      <h3>MRF Drive King</h3>
+      <p>₹17600</p>
+      <button onclick="addToCart('MRF Drive King', 17600, 'bat/mrf drive king.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/ceat warrior.jpg" />
+      <h3>CEAT Warrior</h3>
+      <p>₹16000</p>
+      <button onclick="addToCart('CEAT Warrior', 16000, 'bat/ceat warrior.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/sg power.jpg" />
+      <h3>SG Power Blade</h3>
+      <p>₹15200</p>
+      <button onclick="addToCart('SG Power Blade', 15200, 'bat/sg power.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/kookabura edge.jpg" />
+      <h3>Kookaburra Edge</h3>
+      <p>₹16850</p>
+      <button onclick="addToCart('Kookaburra Edge', 16850, 'bat/kookabura edge.jpg')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="bat/adidas.jpg">
+      <h3>Adidas Master Blaster</h3>
+      <p>₹17999</p>
+      <button onclick="addToCart('Adidas Master Blaster', 17999, 'bat/adidas.jpg')">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

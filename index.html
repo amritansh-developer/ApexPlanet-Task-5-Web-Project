@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BatStore - Home</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <h2>🏏 BatStore</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li>
+          <a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+        </li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <h1>Premium Cricket Bats</h1>
+      <p>Used by international cricketers</p>
+      <a href="shop.html" class="btn">Shop Now</a>
+    </section>
+
+    <section class="premium">
+      <h2>Our Premium Collection</h2>
+
+      <div class="products">
+        <div class="product">
+          <img src="bat/mrf.jpg" />
+          <h3>MRF Genius Grand</h3>
+          <p>₹18999</p>
+          <button onclick="addToCart('MRF Genius Brand', 18999, 'bat/mrf.jpg')">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product">
+          <img src="bat/ceat.jpg" />
+          <h3>CEAT Hitman Edition</h3>
+          <p>₹16999</p>
+          <button onclick="addToCart('CEAT Hitman Edition', 16999, 'bat/ceat.jpg')">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product">
+          <img src="bat/sg.jpg" />
+          <h3>SG Sunny Tonny</h3>
+          <p>₹15999</p>
+          <button onclick="addToCart('SG Sunny Tonny', 15999, 'bat/sg.jpg')">
+            Add to Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="bat/sg klr.jpg" />
+          <h3>SG KLR Edition</h3>
+          <p>₹15800</p>
+          <button onclick="addToCart('SG KLR Edition', 15800, 'bat/sg klr.jpg')">
+            Add to Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="bat/kookabura edge.jpg" />
+          <h3>Kookaburra Edge</h3>
+          <p>₹16850</p>
+          <button onclick="addToCart('Kookaburra Edge', 16850, 'bat/kookabura edge.jpg')">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
